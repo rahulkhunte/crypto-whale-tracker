@@ -182,8 +182,6 @@ Connect:
 
 🌐 Portfolio: rahulkhunte.github.io/portfolio
 
-📧 Email: rahulk.rk903@gmail.com
-
 💼 GitHub: @rahulkhunte
 
 Services offered:
@@ -195,8 +193,6 @@ Web3 API development
 DeFi protocol integration
 
 Smart contract interaction tools
-
-💵 Available for freelance: $20-30/hr
 
 <div align="center">
 ⭐ Star this repo if you find it useful! ⭐
